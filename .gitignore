@@ -1,0 +1,35 @@
+# Qt构建文件和中间文件
+build*/
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# 编译生成文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt Creator文件
+*.creator
+*.files
+*.includes
+*.config
+
+# 调试文件
+debug/
+release/
+*.debug
+*.release
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 项目特定目录
+ChatServer/debug/
+ChatServer/release/
+ChatClient/debug/
+ChatClient/release/
